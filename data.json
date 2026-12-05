@@ -3,7 +3,7 @@
   "team": "La Peña F.C.",
   "tournament": "DAI Futsal · Række 1",
   "season": "2026/27",
-  "updated": "2026-11-22",
+  "updated": "2026-12-05",
   "source": "https://resultater.dai-sport.dk/tms/Turneringer-og-resultater/Pulje-Komplet-Kampprogram.aspx?PuljeId=947",
   "standingsSource": "https://resultater.dai-sport.dk/tms/Turneringer-og-resultater/Pulje-Stilling.aspx?PuljeId=947"
  },
@@ -37,45 +37,45 @@
   {
    "pos": 1,
    "team": "Yu-98",
-   "p": 3,
+   "p": 4,
    "w": 3,
    "d": 0,
-   "l": 0,
-   "gf": 12,
-   "ga": 4,
+   "l": 1,
+   "gf": 14,
+   "ga": 7,
    "pts": 9
   },
   {
    "pos": 2,
    "team": "La Peña F.C.",
-   "p": 3,
-   "w": 2,
+   "p": 4,
+   "w": 3,
    "d": 0,
    "l": 1,
-   "gf": 14,
+   "gf": 17,
    "ga": 12,
-   "pts": 6
+   "pts": 9
   },
   {
    "pos": 3,
    "team": "København Futsal",
-   "p": 3,
-   "w": 2,
+   "p": 4,
+   "w": 3,
    "d": 0,
    "l": 1,
-   "gf": 12,
-   "ga": 11,
-   "pts": 6
+   "gf": 15,
+   "ga": 13,
+   "pts": 9
   },
   {
    "pos": 4,
    "team": "Boldklubben Smæk",
-   "p": 3,
+   "p": 4,
    "w": 1,
    "d": 1,
-   "l": 1,
+   "l": 2,
    "gf": 8,
-   "ga": 10,
+   "ga": 13,
    "pts": 4
   },
   {
@@ -237,7 +237,10 @@
    "away": "København Futsal",
    "venue": "Bellahøj Hal-2",
    "venueId": 539,
-   "result": null
+   "result": {
+    "h": 2,
+    "a": 3
+   }
   },
   {
    "id": 161276,
@@ -248,7 +251,10 @@
    "away": "Boldklubben Smæk",
    "venue": "Bellahøj Hal-2",
    "venueId": 539,
-   "result": null
+   "result": {
+    "h": 3,
+    "a": 0
+   }
   },
   {
    "id": 161277,
